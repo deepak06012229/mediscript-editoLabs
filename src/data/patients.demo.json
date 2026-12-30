@@ -1,0 +1,102 @@
+[
+  {
+    "id": "MS-PT-1001",
+    "name": "Aarav Kulkarni",
+    "age": 34,
+    "gender": "Male",
+    "contactNumber": "+91 98000 10101",
+    "allergies": ["Penicillin"],
+    "registeredAt": "2026-09-14T09:30:00Z",
+    "lastVisit": "2026-12-28"
+  },
+  {
+    "id": "MS-PT-1002",
+    "name": "Meera Nair",
+    "age": 29,
+    "gender": "Female",
+    "contactNumber": "+91 98000 10102",
+    "allergies": [],
+    "registeredAt": "2026-10-02T11:15:00Z",
+    "lastVisit": "2026-12-30"
+  },
+  {
+    "id": "MS-PT-1003",
+    "name": "Rajeshwar Iyer",
+    "age": 58,
+    "gender": "Male",
+    "contactNumber": "+91 98000 10103",
+    "allergies": ["Sulfa Drugs", "Aspirin"],
+    "registeredAt": "2026-08-21T08:45:00Z",
+    "lastVisit": "2026-12-30"
+  },
+  {
+    "id": "MS-PT-1004",
+    "name": "Priya Deshmukh",
+    "age": 42,
+    "gender": "Female",
+    "contactNumber": "+91 98000 10104",
+    "allergies": ["NSAIDs"],
+    "registeredAt": "2026-11-05T14:20:00Z",
+    "lastVisit": "2026-12-27"
+  },
+  {
+    "id": "MS-PT-1005",
+    "name": "Kabir Malhotra",
+    "age": 11,
+    "gender": "Male",
+    "contactNumber": "+91 98000 10105",
+    "allergies": [],
+    "registeredAt": "2026-11-18T16:10:00Z",
+    "lastVisit": "2026-12-29"
+  },
+  {
+    "id": "MS-PT-1006",
+    "name": "Sunita Venkataraman",
+    "age": 64,
+    "gender": "Female",
+    "contactNumber": "+91 98000 10106",
+    "allergies": ["Latex"],
+    "registeredAt": "2026-07-30T10:05:00Z",
+    "lastVisit": "2026-12-26"
+  },
+  {
+    "id": "MS-PT-1007",
+    "name": "Rohan Chatterjee",
+    "age": 47,
+    "gender": "Male",
+    "contactNumber": "+91 98000 10107",
+    "allergies": [],
+    "registeredAt": "2026-10-19T12:40:00Z",
+    "lastVisit": "2026-12-24"
+  },
+  {
+    "id": "MS-PT-1008",
+    "name": "Kavitha Reddy",
+    "age": 37,
+    "gender": "Female",
+    "contactNumber": "+91 98000 10108",
+    "allergies": ["Cephalosporins"],
+    "registeredAt": "2026-09-25T15:50:00Z",
+    "lastVisit": "2026-12-22"
+  },
+  {
+    "id": "MS-PT-1009",
+    "name": "Vikramjeet Singh",
+    "age": 51,
+    "gender": "Male",
+    "contactNumber": "+91 98000 10109",
+    "allergies": [],
+    "registeredAt": "2026-12-01T09:10:00Z",
+    "lastVisit": "2026-12-20"
+  },
+  {
+    "id": "MS-PT-1010",
+    "name": "Niharika Joshi",
+    "age": 25,
+    "gender": "Female",
+    "contactNumber": "+91 98000 10110",
+    "allergies": ["Ibuprofen"],
+    "registeredAt": "2026-12-12T17:00:00Z",
+    "lastVisit": "2026-12-30"
+  }
+]

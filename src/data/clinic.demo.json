@@ -1,0 +1,26 @@
+{
+  "hospital": {
+    "id": "HOSP-DEMO-01",
+    "name": "St. Jude Memorial Outpatient Clinic",
+    "subtitle": "Department of General & Family Medicine (Demonstration Facility)",
+    "address": "412 Cedarbrook Medical Avenue, Suite 200, Bengaluru 560001",
+    "phone": "+91 80 4000 0199",
+    "email": "clinic-demo@mediscript.editolabs.demo",
+    "website": "https://mediscript-demo.editolabs.example",
+    "licenseLabel": "Demo Reg: DEMO-FAC-9042"
+  },
+  "doctor": {
+    "id": "DOC-DEMO-01",
+    "name": "Dr. Ananya Sharma",
+    "qualifications": "MBBS, MD (General Medicine)",
+    "specialty": "General & Family Medicine",
+    "registrationNumber": "DEMO-NMC-48291",
+    "email": "dr.ananya.sharma@stjude-demo.org",
+    "phone": "+91 80 4000 0144",
+    "clinicHours": "09:00 AM – 05:30 PM"
+  },
+  "demoCredentials": {
+    "email": "dr.ananya.sharma@stjude-demo.org",
+    "password": "MediScriptDemo2026"
+  }
+}

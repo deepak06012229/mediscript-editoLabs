@@ -1,0 +1,152 @@
+[
+  {
+    "id": "MED-DEMO-01",
+    "name": "Paracet Demo 500",
+    "genericName": "Acetaminophen (Paracetamol)",
+    "strength": "500 mg",
+    "dosageForm": "Tablet",
+    "category": "Analgesic & Antipyretic",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-02",
+    "name": "Amoxyclav Demo 625",
+    "genericName": "Amoxicillin + Clavulanic Acid",
+    "strength": "500 mg / 125 mg",
+    "dosageForm": "Tablet",
+    "category": "Penicillin-class Antibiotic",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-03",
+    "name": "Azithro Demo 500",
+    "genericName": "Azithromycin",
+    "strength": "500 mg",
+    "dosageForm": "Tablet",
+    "category": "Macrolide Antibiotic",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-04",
+    "name": "Pantop Demo DR",
+    "genericName": "Pantoprazole Sodium",
+    "strength": "40 mg",
+    "dosageForm": "Tablet",
+    "category": "Proton Pump Inhibitor",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-05",
+    "name": "Metform Demo SR",
+    "genericName": "Metformin Hydrochloride",
+    "strength": "500 mg",
+    "dosageForm": "Tablet",
+    "category": "Antidiabetic",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-06",
+    "name": "AmloDemo 5",
+    "genericName": "Amlodipine Besylate",
+    "strength": "5 mg",
+    "dosageForm": "Tablet",
+    "category": "Antihypertensive",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-07",
+    "name": "Atorva Demo 10",
+    "genericName": "Atorvastatin",
+    "strength": "10 mg",
+    "dosageForm": "Tablet",
+    "category": "Lipid Lowering",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-08",
+    "name": "Cetirizine Demo 10",
+    "genericName": "Cetirizine Hydrochloride",
+    "strength": "10 mg",
+    "dosageForm": "Tablet",
+    "category": "Antihistamine",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-09",
+    "name": "Salbutamol Demo MDI",
+    "genericName": "Salbutamol Sulfate",
+    "strength": "100 mcg / actuation",
+    "dosageForm": "Inhaler",
+    "category": "Bronchodilator",
+    "defaultUnit": "2 puffs",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-10",
+    "name": "Tussolv Demo Syrup",
+    "genericName": "Dextromethorphan + Guaifenesin",
+    "strength": "10 mg + 100 mg / 5 ml",
+    "dosageForm": "Syrup",
+    "category": "Antitussive & Expectorant",
+    "defaultUnit": "5 ml",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-11",
+    "name": "Cefixime Demo 200",
+    "genericName": "Cefixime",
+    "strength": "200 mg",
+    "dosageForm": "Tablet",
+    "category": "Cephalosporin Antibiotic",
+    "defaultUnit": "1 tablet",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-12",
+    "name": "Omepra Demo 20",
+    "genericName": "Omeprazole",
+    "strength": "20 mg",
+    "dosageForm": "Capsule",
+    "category": "Gastroprotective",
+    "defaultUnit": "1 capsule",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-13",
+    "name": "HydraLyte Demo ORS",
+    "genericName": "Oral Rehydration Salts (WHO Formula)",
+    "strength": "20.5 g",
+    "dosageForm": "Sachet",
+    "category": "Electrolyte Replacement",
+    "defaultUnit": "1 sachet in 1 L water",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-14",
+    "name": "Diclofenac Demo Gel",
+    "genericName": "Diclofenac Diethylamine",
+    "strength": "1.16% w/w",
+    "dosageForm": "Cream",
+    "category": "Topical Analgesic",
+    "defaultUnit": "Thin layer locally",
+    "isDemoData": true
+  },
+  {
+    "id": "MED-DEMO-15",
+    "name": "TobraClear Demo Drops",
+    "genericName": "Tobramycin",
+    "strength": "0.3% w/v",
+    "dosageForm": "Drops",
+    "category": "Ophthalmic Antibiotic",
+    "defaultUnit": "1 drop",
+    "isDemoData": true
+  }
+]
